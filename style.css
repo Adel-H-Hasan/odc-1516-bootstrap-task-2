@@ -1,0 +1,6 @@
+body { color: #202632; }
+.product-art { min-height: 360px; position: relative; overflow: hidden; background: linear-gradient(135deg, #a7d8ff, #d9c5ff 55%, #ffd4ae); display: grid; place-items: center; }
+.product-art > span { position:absolute; top:20px; left:20px; background:#fff; padding:6px 12px; border-radius:20px; font-size:.75rem; font-weight:700; letter-spacing:.08em; }
+.circle { width: 170px; height: 220px; border-radius: 45% 45% 28% 28%; background: linear-gradient(90deg,#1e3a8a,#3b82f6 48%,#1e3a8a); box-shadow: 18px 22px 28px #27364a55; position:relative; }
+.circle::before { content:""; position:absolute; width:75px; height:36px; border:10px solid #1e3a8a; border-bottom:0; border-radius:50px 50px 0 0; top:-30px; left:48px; }
+.feature { border:0; box-shadow:0 8px 24px #24324a12; }
